@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-29 12:40 (北京时间)",
-  "source_generated_at": "2026-11-29 02:54",
-  "source_total": 2483,
-  "matched_count": 172,
-  "total": 264,
-  "open_count": 100,
+  "generated_at": "2026-11-30 06:57 (北京时间)",
+  "source_generated_at": "2026-11-27 09:20",
+  "source_total": 4133,
+  "matched_count": 174,
+  "total": 266,
+  "open_count": 101,
   "projects": [
     {
       "id": "O01",
@@ -2640,9 +2640,9 @@
       "sourceUrl": "https://ggzyjyjgj.cq.gov.cn/xmxx/002008/20261118/448a9708-140a-4ff9-8e8b-cafe298f9918.html"
     },
     {
-      "id": "D6e167d4c",
+      "id": "D2e48f482",
       "category": "open",
-      "name": "深圳市公安局盐田分局视频会议系统升级改造项目的采购公告",
+      "name": "深圳医学科学院永久场地地块二会议设备采购项目（A）招标公告",
       "type": "在招项目",
       "region": "广东",
       "city": "深圳",
@@ -2654,19 +2654,47 @@
       "deadline": "",
       "bidMethod": "",
       "biz": [
-        "会议系统"
+        "其他"
       ],
       "fit": "track",
       "local": true,
       "tags": [
         "每日抓取",
-        "在招",
-        "视频会议"
+        "在招"
       ],
-      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：视频会议 ｜ 发布日期：2026-11-27",
-      "detail": "由每日自动同步生成。原始标题：深圳市公安局盐田分局视频会议系统升级改造项目的采购公告。请点击来源链接核实详情、预算与截止日期。",
-      "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20775299",
+      "summary": "来源：中国政府采购网 ｜ 关键词：未标注 ｜ 发布日期：2026-11-27",
+      "detail": "由每日自动同步生成。原始标题：深圳医学科学院永久场地地块二会议设备采购项目（A）招标公告。请点击来源链接核实详情、预算与截止日期。",
+      "source": "中国政府采购网",
+      "sourceUrl": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202611/t20261127_27766697.htm",
+      "follow": false
+    },
+    {
+      "id": "D3217a2c2",
+      "category": "open",
+      "name": "香港中文大学（深圳）医院8号楼会议室设备采购项目（A）招标公告",
+      "type": "在招项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-11-27",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "其他"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "在招"
+      ],
+      "summary": "来源：中国政府采购网 ｜ 关键词：未标注 ｜ 发布日期：2026-11-27",
+      "detail": "由每日自动同步生成。原始标题：香港中文大学（深圳）医院8号楼会议室设备采购项目（A）招标公告。请点击来源链接核实详情、预算与截止日期。",
+      "source": "中国政府采购网",
+      "sourceUrl": "http://www.ccgp.gov.cn/cggg/dfgg/gkzb/202611/t20261127_27766688.htm",
       "follow": false
     },
     {
@@ -2760,36 +2788,6 @@
       "follow": false
     },
     {
-      "id": "De6b62ce4",
-      "category": "open",
-      "name": "深圳医学科学院永久场地地块二会议设备采购项目（A）招标公告",
-      "type": "在招项目",
-      "region": "广东",
-      "city": "深圳",
-      "amount": 0,
-      "budget": 0,
-      "winner": "",
-      "date": "2026-11-26",
-      "due": "",
-      "deadline": "",
-      "bidMethod": "",
-      "biz": [
-        "会议系统"
-      ],
-      "fit": "track",
-      "local": true,
-      "tags": [
-        "每日抓取",
-        "在招",
-        "会议"
-      ],
-      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：会议 ｜ 发布日期：2026-11-26",
-      "detail": "由每日自动同步生成。原始标题：深圳医学科学院永久场地地块二会议设备采购项目（A）招标公告。请点击来源链接核实详情、预算与截止日期。",
-      "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://zfcg.szggzy.com:8084/gsgg/002001/002001002/002001002001/20261126/33625768-2604-4230-898d-1470b7b03053.html",
-      "follow": false
-    },
-    {
       "id": "D7521368d",
       "category": "yale",
       "name": "深圳市公安局监所管理支队会议室设备采购项目(二次采购）的采购结果公告",
@@ -2820,7 +2818,7 @@
       "follow": false
     },
     {
-      "id": "D49317ac2",
+      "id": "D72ac2320",
       "category": "yale",
       "name": "光明区视联网会议系统及终端采购结果公告",
       "type": "历史项目",
@@ -2846,20 +2844,20 @@
       "summary": "来源：深圳公共资源交易中心 ｜ 关键词：会议 ｜ 发布日期：2026-11-26",
       "detail": "由每日自动同步生成。原始标题：光明区视联网会议系统及终端采购结果公告。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://zfcg.szggzy.com:8084/gsgg/002001/002001008/002001008002/20261126/a3dd1e65-a93a-4b2f-b9e2-3624f6a1a628.html",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20772334",
       "follow": false
     },
     {
-      "id": "D3f2429e2",
+      "id": "D17ef96d7",
       "category": "open",
-      "name": "香港中文大学（深圳）医院8号楼会议室设备采购项目（A）招标公告",
+      "name": "东莞分公司采购华为视频会议终端Box610评审结果公示",
       "type": "在招项目",
       "region": "广东",
-      "city": "深圳",
+      "city": "东莞",
       "amount": 0,
       "budget": 0,
       "winner": "",
-      "date": "2026-11-26",
+      "date": "2026-11-25",
       "due": "",
       "deadline": "",
       "bidMethod": "",
@@ -2871,12 +2869,73 @@
       "tags": [
         "每日抓取",
         "在招",
+        "视频会议"
+      ],
+      "summary": "来源：深圳阳光采购平台 ｜ 关键词：视频会议 ｜ 发布日期：2026-11-25",
+      "detail": "由每日自动同步生成。原始标题：东莞分公司采购华为视频会议终端Box610评审结果公示。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳阳光采购平台",
+      "sourceUrl": "https://ygcg.szexgrp.com/jyxxDetails.htm?bidSectionNumber=XJCG2611131452–001&contentId=20767931&code=hxrgs",
+      "follow": false
+    },
+    {
+      "id": "D2cf64475",
+      "category": "open",
+      "name": "深圳市宝安区人民医院整体改造工程（二期）配套医疗设备购置、信息化建设及首次开办配置项目--机器人和第二批办公会议设备采购项目",
+      "type": "在招项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-11-25",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "会议系统"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "在招",
+        "信息化建设",
         "会议"
       ],
-      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：会议 ｜ 发布日期：2026-11-26",
-      "detail": "由每日自动同步生成。原始标题：香港中文大学（深圳）医院8号楼会议室设备采购项目（A）招标公告。请点击来源链接核实详情、预算与截止日期。",
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：信息化建设、会议 ｜ 发布日期：2026-11-25",
+      "detail": "由每日自动同步生成。原始标题：深圳市宝安区人民医院整体改造工程（二期）配套医疗设备购置、信息化建设及首次开办配置项目--机器人和第二批办公会议设备采购项目。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://zfcg.szggzy.com:8084/gsgg/002001/002001002/002001002001/20261126/6b4f2bfb-dcb7-4e14-b493-5c41642de1d8.html",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20769088",
+      "follow": false
+    },
+    {
+      "id": "Da5e026f3",
+      "category": "yale",
+      "name": "深圳市福田区荔园小学（通新岭）二楼会议室维修改造项目的采购结果公告",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-11-25",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "会议系统"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "中标",
+        "会议"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：会议 ｜ 发布日期：2026-11-25",
+      "detail": "由每日自动同步生成。原始标题：深圳市福田区荔园小学（通新岭）二楼会议室维修改造项目的采购结果公告。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20769007",
       "follow": false
     },
     {
@@ -3180,7 +3239,7 @@
       "follow": false
     },
     {
-      "id": "D9bce9b31",
+      "id": "D4b4b1889",
       "category": "open",
       "name": "深圳外国语小学多媒体教学平台升级改造项目（A）招标公告",
       "type": "在招项目",
@@ -3206,11 +3265,11 @@
       "summary": "来源：深圳公共资源交易中心 ｜ 关键词：多媒体 ｜ 发布日期：2026-11-20",
       "detail": "由每日自动同步生成。原始标题：深圳外国语小学多媒体教学平台升级改造项目（A）招标公告。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://zfcg.szggzy.com:8084/gsgg/002001/002001002/002001002001/20261120/c990826d-83d2-447c-93df-818f4c93b47d.html",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20757999",
       "follow": false
     },
     {
-      "id": "D2f071a0f",
+      "id": "D15caaeef",
       "category": "open",
       "name": "深圳职业技术大学西丽校区公共教室投影仪更新（A）招标公告",
       "type": "在招项目",
@@ -3236,7 +3295,7 @@
       "summary": "来源：深圳公共资源交易中心 ｜ 关键词：投影 ｜ 发布日期：2026-11-20",
       "detail": "由每日自动同步生成。原始标题：深圳职业技术大学西丽校区公共教室投影仪更新（A）招标公告。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://zfcg.szggzy.com:8084/gsgg/002001/002001002/002001002001/20261120/64807e28-93e7-47e9-b73b-10075b78485a.html",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20757439",
       "follow": false
     },
     {
@@ -3270,7 +3329,7 @@
       "follow": false
     },
     {
-      "id": "D2a159a97",
+      "id": "D21141012",
       "category": "open",
       "name": "深圳大学艺术综合楼教室设备设施投影仪采购（A）招标公告",
       "type": "在招项目",
@@ -3296,7 +3355,7 @@
       "summary": "来源：深圳公共资源交易中心 ｜ 关键词：投影 ｜ 发布日期：2026-11-20",
       "detail": "由每日自动同步生成。原始标题：深圳大学艺术综合楼教室设备设施投影仪采购（A）招标公告。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://zfcg.szggzy.com:8084/gsgg/002001/002001002/002001002001/20261120/6043b7e4-7a0d-46e9-b823-c585c94bbccd.html",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20758439",
       "follow": false
     },
     {
@@ -3630,7 +3689,7 @@
       "follow": false
     },
     {
-      "id": "D6735509c",
+      "id": "Dc5dc6063",
       "category": "yale",
       "name": "国家技术标准创新基地（深圳）会议设备采购中标（成交）结果公示",
       "type": "历史项目",
@@ -3656,7 +3715,7 @@
       "summary": "来源：深圳公共资源交易中心 ｜ 关键词：会议 ｜ 发布日期：2026-11-16",
       "detail": "由每日自动同步生成。原始标题：国家技术标准创新基地（深圳）会议设备采购中标（成交）结果公示。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://zfcg.szggzy.com:8084/gsgg/002001/002001004/002001004001/20261116/c6a0d921-690e-48ec-aaf9-edd1c825505e.html",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20752387",
       "follow": false
     },
     {
@@ -3750,7 +3809,7 @@
       "follow": false
     },
     {
-      "id": "Df75828a8",
+      "id": "D08f1cc8f",
       "category": "yale",
       "name": "关于深圳市第一职业技术学校职教园校区（一期）办公会议图书馆家具采购项目的更正公告",
       "type": "历史项目",
@@ -3775,12 +3834,12 @@
       ],
       "summary": "来源：深圳公共资源交易中心 ｜ 关键词：会议 ｜ 发布日期：2026-11-13",
       "detail": "由每日自动同步生成。原始标题：关于深圳市第一职业技术学校职教园校区（一期）办公会议图书馆家具采购项目的更正公告。请点击来源链接核实详情、预算与截止日期。",
-      "source": "中国政府采购网",
-      "sourceUrl": "http://www.ccgp.gov.cn/cggg/dfgg/gzgg/202611/t20261114_27685356.htm",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20750386",
       "follow": false
     },
     {
-      "id": "Dc4510833",
+      "id": "D5f2b7cdb",
       "category": "yale",
       "name": "深圳市红山中学民治校区采购多功能报告厅设施设备中标（成交）结果公告",
       "type": "历史项目",
@@ -3806,7 +3865,7 @@
       "summary": "来源：深圳公共资源交易中心 ｜ 关键词：多功能 ｜ 发布日期：2026-11-13",
       "detail": "由每日自动同步生成。原始标题：深圳市红山中学民治校区采购多功能报告厅设施设备中标（成交）结果公告。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://zfcg.szggzy.com:8084/gsgg/002001/002001004/002001004001/20261113/849fdd22-c9b6-4278-b503-5666eca2ccb9.html",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20750479",
       "follow": false
     },
     {
@@ -3900,7 +3959,7 @@
       "follow": false
     },
     {
-      "id": "Dd70980a6",
+      "id": "D2aae7680",
       "category": "open",
       "name": "深圳市第一职业技术学校办公会议图书馆家具采购（A）招标公告",
       "type": "在招项目",
@@ -3926,7 +3985,7 @@
       "summary": "来源：深圳公共资源交易中心 ｜ 关键词：会议 ｜ 发布日期：2026-11-12",
       "detail": "由每日自动同步生成。原始标题：深圳市第一职业技术学校办公会议图书馆家具采购（A）招标公告。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://zfcg.szggzy.com:8084/gsgg/002001/002001002/002001002001/20261112/2912f75c-3c97-4643-b82d-d9710f6497bc.html",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20747026",
       "follow": false
     },
     {
@@ -4052,7 +4111,7 @@
       "follow": false
     },
     {
-      "id": "D6628079f",
+      "id": "Dca00a018",
       "category": "open",
       "name": "【初始合同】深圳河套学院交互式多媒体实验室设备采购项目合同公示",
       "type": "在招项目",
@@ -4078,11 +4137,11 @@
       "summary": "来源：深圳公共资源交易中心 ｜ 关键词：多媒体 ｜ 发布日期：2026-11-11",
       "detail": "由每日自动同步生成。原始标题：【初始合同】深圳河套学院交互式多媒体实验室设备采购项目合同公示。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://zfcg.szggzy.com:8084/gsgg/002002/002002001/20261111/933c9b2e-6d77-4669-85ad-b9aaad7ba44f.html",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20742930",
       "follow": false
     },
     {
-      "id": "D93fe8214",
+      "id": "D70352397",
       "category": "open",
       "name": "光明区视联网会议系统自行采购公告",
       "type": "在招项目",
@@ -4108,7 +4167,7 @@
       "summary": "来源：深圳公共资源交易中心 ｜ 关键词：会议 ｜ 发布日期：2026-11-11",
       "detail": "由每日自动同步生成。原始标题：光明区视联网会议系统自行采购公告。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://zfcg.szggzy.com:8084/gsgg/002001/002001008/002001008001/20261111/065a8e62-af25-4e1a-9b2a-761fc22c1617.html",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20744262",
       "follow": false
     },
     {
@@ -4262,7 +4321,7 @@
       "follow": false
     },
     {
-      "id": "D7b1f4ad5",
+      "id": "Dd2eacdf2",
       "category": "open",
       "name": "【初始合同】深圳河套学院交互式多媒体实验室图形工作站采购项目合同公示",
       "type": "在招项目",
@@ -4288,7 +4347,7 @@
       "summary": "来源：深圳公共资源交易中心 ｜ 关键词：多媒体 ｜ 发布日期：2026-11-10",
       "detail": "由每日自动同步生成。原始标题：【初始合同】深圳河套学院交互式多媒体实验室图形工作站采购项目合同公示。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://zfcg.szggzy.com:8084/gsgg/002002/002002001/20261110/c990608b-4999-4767-a39f-d5b44335214e.html",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20742092",
       "follow": false
     },
     {
@@ -4831,7 +4890,7 @@
       "follow": false
     },
     {
-      "id": "D4df5ecc0",
+      "id": "Daf0fbdac",
       "category": "yale",
       "name": "深圳市应急管理监测预警指挥中心指挥大厅会议保障服务意向公开",
       "type": "历史项目",
@@ -4857,7 +4916,7 @@
       "summary": "来源：深圳公共资源交易中心 ｜ 关键词：会议 ｜ 发布日期：2026-11-05",
       "detail": "由每日自动同步生成。原始标题：深圳市应急管理监测预警指挥中心指挥大厅会议保障服务意向公开。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://zfcg.szggzy.com:8084/gsgg/002001/002001001/002001001002/20261105/4d419583-a0c1-4c7d-a8ee-a2e4458f73c9.html",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20732404",
       "follow": false
     },
     {
@@ -5011,7 +5070,7 @@
       "follow": false
     },
     {
-      "id": "D6cccb3c7",
+      "id": "D985e2b4e",
       "category": "yale",
       "name": "深圳市应急管理局市应急管理局会议室会务服务和音视频技术支持服务项目意向公开",
       "type": "历史项目",
@@ -5037,7 +5096,7 @@
       "summary": "来源：深圳公共资源交易中心 ｜ 关键词：音视频 ｜ 发布日期：2026-11-03",
       "detail": "由每日自动同步生成。原始标题：深圳市应急管理局市应急管理局会议室会务服务和音视频技术支持服务项目意向公开。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://zfcg.szggzy.com:8084/gsgg/002001/002001001/002001001002/20261103/75a76f58-6015-4ca8-b6ac-17ea14121a2b.html",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20727990",
       "follow": false
     },
     {
@@ -5221,7 +5280,7 @@
       "follow": false
     },
     {
-      "id": "Df462afff",
+      "id": "Dc3c704df",
       "category": "open",
       "name": "深圳市红山中学民治校区采购多功能报告厅设施设备（A）招标公告",
       "type": "在招项目",
@@ -5247,7 +5306,7 @@
       "summary": "来源：深圳公共资源交易中心 ｜ 关键词：多功能 ｜ 发布日期：2026-11-02",
       "detail": "由每日自动同步生成。原始标题：深圳市红山中学民治校区采购多功能报告厅设施设备（A）招标公告。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://zfcg.szggzy.com:8084/gsgg/002001/002001002/002001002001/20261102/0ac5b13a-2383-4b93-b3fb-ae58d4171e46.html",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20725462",
       "follow": false
     },
     {
@@ -5461,7 +5520,7 @@
       "follow": false
     },
     {
-      "id": "D60c802e9",
+      "id": "De378598d",
       "category": "open",
       "name": "国家技术标准创新基地（深圳）会议设备采购（A）招标公告",
       "type": "在招项目",
@@ -5487,7 +5546,7 @@
       "summary": "来源：深圳公共资源交易中心 ｜ 关键词：会议 ｜ 发布日期：2026-10-30",
       "detail": "由每日自动同步生成。原始标题：国家技术标准创新基地（深圳）会议设备采购（A）招标公告。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://zfcg.szggzy.com:8084/gsgg/002001/002001002/002001002001/20261030/4360cef5-7524-4989-87d7-1161fd3c5ce9.html",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20721743",
       "follow": false
     },
     {
@@ -5611,7 +5670,7 @@
       "follow": false
     },
     {
-      "id": "D0f19b4b1",
+      "id": "De23c2967",
       "category": "open",
       "name": "【初始合同】龙岗区视频会议系统运维服务采购项目合同公示",
       "type": "在招项目",
@@ -5637,11 +5696,11 @@
       "summary": "来源：深圳公共资源交易中心 ｜ 关键词：视频会议 ｜ 发布日期：2026-10-29",
       "detail": "由每日自动同步生成。原始标题：【初始合同】龙岗区视频会议系统运维服务采购项目合同公示。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://zfcg.szggzy.com:8084/gsgg/002002/002002001/20261029/d8b5932e-144e-4f46-84a0-07db2dca250d.html",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20716782",
       "follow": false
     },
     {
-      "id": "D36c2022e",
+      "id": "Dedb552b9",
       "category": "open",
       "name": "【初始合同】深圳市公安局南山分局视频会议保障及PDT设备采购合同公示",
       "type": "在招项目",
@@ -5667,7 +5726,7 @@
       "summary": "来源：深圳公共资源交易中心 ｜ 关键词：视频会议 ｜ 发布日期：2026-10-29",
       "detail": "由每日自动同步生成。原始标题：【初始合同】深圳市公安局南山分局视频会议保障及PDT设备采购合同公示。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://zfcg.szggzy.com:8084/gsgg/002002/002002001/20261029/f3141d9b-81e9-452e-a940-ed7969055c1e.html",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20716696",
       "follow": false
     },
     {
@@ -6391,7 +6450,7 @@
       "follow": false
     },
     {
-      "id": "D3ed49989",
+      "id": "De1ccd47f",
       "category": "yale",
       "name": "深圳河套学院交互式多媒体实验室设备采购项目中标（成交）结果公告",
       "type": "历史项目",
@@ -6417,11 +6476,11 @@
       "summary": "来源：深圳公共资源交易中心 ｜ 关键词：多媒体 ｜ 发布日期：2026-10-23",
       "detail": "由每日自动同步生成。原始标题：深圳河套学院交互式多媒体实验室设备采购项目中标（成交）结果公告。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://zfcg.szggzy.com:8084/gsgg/002001/002001004/002001004001/20261023/b0992154-8e1d-49d2-993c-d06d8a3d6b4a.html",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20707430",
       "follow": false
     },
     {
-      "id": "D6b985b57",
+      "id": "Df912c277",
       "category": "yale",
       "name": "深圳河套学院交互式多媒体实验室图形工作站采购项目中标（成交）结果公告",
       "type": "历史项目",
@@ -6447,11 +6506,11 @@
       "summary": "来源：深圳公共资源交易中心 ｜ 关键词：多媒体 ｜ 发布日期：2026-10-23",
       "detail": "由每日自动同步生成。原始标题：深圳河套学院交互式多媒体实验室图形工作站采购项目中标（成交）结果公告。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://zfcg.szggzy.com:8084/gsgg/002001/002001004/002001004001/20261023/6d842ba9-4903-4832-8d72-d6863f4b9ff8.html",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20706413",
       "follow": false
     },
     {
-      "id": "Da80abb25",
+      "id": "D33601907",
       "category": "yale",
       "name": "深圳职业技术大学深汕校区（开办）家具项目（会议室、多功能厅、休息室及教师公寓补配）意向公开",
       "type": "历史项目",
@@ -6476,8 +6535,8 @@
       ],
       "summary": "来源：深圳公共资源交易中心 ｜ 关键词：会议 ｜ 发布日期：2026-10-23",
       "detail": "由每日自动同步生成。原始标题：深圳职业技术大学深汕校区（开办）家具项目（会议室、多功能厅、休息室及教师公寓补配）意向公开。请点击来源链接核实详情、预算与截止日期。",
-      "source": "机电设备采购平台",
-      "sourceUrl": "https://www.chinamae.com/purchases/cccb831cc103959e81b7eed5ed56621a.html",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20706289",
       "follow": false
     },
     {
@@ -6601,7 +6660,7 @@
       "follow": false
     },
     {
-      "id": "D6e83518f",
+      "id": "D4e2154f3",
       "category": "yale",
       "name": "深圳市公安局南山分局视频会议保障及PDT设备采购中标（成交）结果公告",
       "type": "历史项目",
@@ -6627,7 +6686,7 @@
       "summary": "来源：深圳公共资源交易中心 ｜ 关键词：视频会议 ｜ 发布日期：2026-10-21",
       "detail": "由每日自动同步生成。原始标题：深圳市公安局南山分局视频会议保障及PDT设备采购中标（成交）结果公告。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://zfcg.szggzy.com:8084/gsgg/002001/002001004/002001004001/20261021/6eed749b-6ded-4069-8078-815df955e387.html",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20701776",
       "follow": false
     },
     {
@@ -6691,7 +6750,7 @@
       "follow": false
     },
     {
-      "id": "D02e7354e",
+      "id": "Dd2c85a7c",
       "category": "yale",
       "name": "深圳职业技术大学深汕校区（开办）D01公共机房多媒体设备意向公开",
       "type": "历史项目",
@@ -6717,7 +6776,7 @@
       "summary": "来源：深圳公共资源交易中心 ｜ 关键词：多媒体 ｜ 发布日期：2026-10-21",
       "detail": "由每日自动同步生成。原始标题：深圳职业技术大学深汕校区（开办）D01公共机房多媒体设备意向公开。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://zfcg.szggzy.com:8084/gsgg/002001/002001001/002001001002/20261021/d309b420-2640-4580-807f-378a8cf914cc.html",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20701432",
       "follow": false
     },
     {
@@ -6871,7 +6930,7 @@
       "follow": false
     },
     {
-      "id": "De51be311",
+      "id": "D7171ee01",
       "category": "yale",
       "name": "深圳职业技术大学西丽校区公共教室投影仪更新意向公开",
       "type": "历史项目",
@@ -6897,7 +6956,7 @@
       "summary": "来源：深圳公共资源交易中心 ｜ 关键词：投影 ｜ 发布日期：2026-10-20",
       "detail": "由每日自动同步生成。原始标题：深圳职业技术大学西丽校区公共教室投影仪更新意向公开。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://zfcg.szggzy.com:8084/gsgg/002001/002001001/002001001002/20261020/98458bf7-db15-4207-86b1-91e4f78bd3a5.html",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20697255",
       "follow": false
     },
     {
@@ -7021,7 +7080,7 @@
       "follow": false
     },
     {
-      "id": "Da2536011",
+      "id": "D59cc6dcb",
       "category": "yale",
       "name": "龙岗区视频会议系统运维服务采购项目中标（成交）结果公示",
       "type": "历史项目",
@@ -7047,7 +7106,7 @@
       "summary": "来源：深圳公共资源交易中心 ｜ 关键词：视频会议 ｜ 发布日期：2026-10-19",
       "detail": "由每日自动同步生成。原始标题：龙岗区视频会议系统运维服务采购项目中标（成交）结果公示。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://zfcg.szggzy.com:8084/gsgg/002001/002001004/002001004001/20261019/62d92223-50de-4fa1-8f37-7bf57c2e6a20.html",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20696701",
       "follow": false
     },
     {
@@ -7471,7 +7530,7 @@
       "follow": false
     },
     {
-      "id": "D3923f3b7",
+      "id": "De79eec87",
       "category": "open",
       "name": "【初始合同】深圳市第二高级中学艺术基地舞台灯光设备采购合同公示",
       "type": "在招项目",
@@ -7497,7 +7556,7 @@
       "summary": "来源：深圳公共资源交易中心 ｜ 关键词：灯光 ｜ 发布日期：2026-10-15",
       "detail": "由每日自动同步生成。原始标题：【初始合同】深圳市第二高级中学艺术基地舞台灯光设备采购合同公示。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://zfcg.szggzy.com:8084/gsgg/002002/002002001/20261015/6b112f12-181a-49d1-8c1a-7e4af3214097.html",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20690324",
       "follow": false
     },
     {
@@ -7531,7 +7590,7 @@
       "follow": false
     },
     {
-      "id": "De2a40501",
+      "id": "Da73e49f4",
       "category": "yale",
       "name": "香港中文大学（深圳）音乐学院图书馆多功能影音厅高清投影仪采购项目竞价采购中标（成交）结果公告",
       "type": "历史项目",
@@ -7557,7 +7616,7 @@
       "summary": "来源：深圳公共资源交易中心 ｜ 关键词：多功能 ｜ 发布日期：2026-10-14",
       "detail": "由每日自动同步生成。原始标题：香港中文大学（深圳）音乐学院图书馆多功能影音厅高清投影仪采购项目竞价采购中标（成交）结果公告。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://zfcg.szggzy.com:8084/gsgg/002001/002001004/002001004001/20261014/06c8a333-e8fa-461a-b929-98b7b2a340c0.html",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20685749",
       "follow": false
     },
     {
@@ -7741,7 +7800,7 @@
       "follow": false
     },
     {
-      "id": "Da95d2f20",
+      "id": "D53dec926",
       "category": "open",
       "name": "深圳河套学院交互式多媒体实验室设备采购项目（A）招标公告",
       "type": "在招项目",
@@ -7767,7 +7826,7 @@
       "summary": "来源：深圳公共资源交易中心 ｜ 关键词：多媒体 ｜ 发布日期：2026-10-12",
       "detail": "由每日自动同步生成。原始标题：深圳河套学院交互式多媒体实验室设备采购项目（A）招标公告。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://zfcg.szggzy.com:8084/gsgg/002001/002001002/002001002001/20261012/dc038f9e-25ea-4c74-bb9d-e5fa1f0a8efc.html",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20681914",
       "follow": false
     },
     {
