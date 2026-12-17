@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-17 07:18 (北京时间)",
-  "source_generated_at": "2026-12-16 16:54",
-  "source_total": 19810,
-  "matched_count": 252,
-  "total": 344,
-  "open_count": 128,
+  "generated_at": "2026-12-18 04:53 (北京时间)",
+  "source_generated_at": "2026-12-17 01:27",
+  "source_total": 19767,
+  "matched_count": 250,
+  "total": 342,
+  "open_count": 127,
   "projects": [
     {
       "id": "O01",
@@ -2640,35 +2640,6 @@
       "sourceUrl": "https://ggzyjyjgj.cq.gov.cn/xmxx/002008/20261118/448a9708-140a-4ff9-8e8b-cafe298f9918.html"
     },
     {
-      "id": "D1bb95db9",
-      "category": "open",
-      "name": "大鹏环水2026年机房会议系统维护升级采购项目(二次采购)采购公告",
-      "type": "在招项目",
-      "region": "广东",
-      "city": "",
-      "amount": 0,
-      "budget": 0,
-      "winner": "",
-      "date": "2026-12-16",
-      "due": "",
-      "deadline": "",
-      "bidMethod": "",
-      "biz": [
-        "其他"
-      ],
-      "fit": "track",
-      "local": true,
-      "tags": [
-        "每日抓取",
-        "在招"
-      ],
-      "summary": "来源：深圳环水集团·招标采购 ｜ 关键词：未标注 ｜ 发布日期：2026-12-16",
-      "detail": "由每日自动同步生成。原始标题：大鹏环水2026年机房会议系统维护升级采购项目(二次采购)采购公告。请点击来源链接核实详情、预算与截止日期。",
-      "source": "深圳环水集团·招标采购",
-      "sourceUrl": "https://cg.sz-water.com.cn:443/hfcggg/96783.jhtml",
-      "follow": false
-    },
-    {
       "id": "D32335d7c",
       "category": "yale",
       "name": "【初始合同】深圳外国语小学多媒体教学平台升级改造项目合同公示",
@@ -2720,10 +2691,9 @@
       "tags": [
         "每日抓取",
         "在招",
-        "灯光",
-        "酒店"
+        "灯光"
       ],
-      "summary": "来源：深圳阳光采购平台 ｜ 关键词：灯光、酒店 ｜ 发布日期：2026-12-15",
+      "summary": "来源：深圳阳光采购平台 ｜ 关键词：灯光 ｜ 发布日期：2026-12-15",
       "detail": "由每日自动同步生成。原始标题：深圳湾万丽酒店逸庭吧增加灯光布置招标。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳阳光采购平台",
       "sourceUrl": "https://ygcg.szexgrp.com/jyxxDetails.htm?bidSectionNumber=YG26ZG0062786-01&contentId=20816626&code=cggg",
@@ -2751,10 +2721,9 @@
       "tags": [
         "每日抓取",
         "中标",
-        "音响",
-        "酒店"
+        "音响"
       ],
-      "summary": "来源：深圳阳光采购平台 ｜ 关键词：音响、酒店 ｜ 发布日期：2026-12-15",
+      "summary": "来源：深圳阳光采购平台 ｜ 关键词：音响 ｜ 发布日期：2026-12-15",
       "detail": "由每日自动同步生成。原始标题：2026年南山香格里拉酒店音响以及LED屏维保项目结果公告。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳阳光采购平台",
       "sourceUrl": "https://ygcg.szexgrp.com/jyxxDetails.htm?bidSectionNumber=FW-20260113-0780&contentId=20816658&code=jggs",
@@ -2788,36 +2757,6 @@
       "detail": "由每日自动同步生成。原始标题：深圳市国际贸易展览有限公司2027-2029年度舞台设备及会议物料租赁服务项目澄清公告。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳阳光采购平台",
       "sourceUrl": "https://ygcg.szexgrp.com/jyxxDetails.htm?bidSectionNumber=YG26QG0061993-01&contentId=20817744&code=bggg",
-      "follow": false
-    },
-    {
-      "id": "D60caac21",
-      "category": "yale",
-      "name": "2026年深圳地区市场客服业务暨经营分析系列会议活动项目候选人公示",
-      "type": "历史项目",
-      "region": "广东",
-      "city": "深圳",
-      "amount": 0,
-      "budget": 0,
-      "winner": "",
-      "date": "2026-12-15",
-      "due": "",
-      "deadline": "",
-      "bidMethod": "",
-      "biz": [
-        "会议系统"
-      ],
-      "fit": "track",
-      "local": true,
-      "tags": [
-        "每日抓取",
-        "中标",
-        "会议"
-      ],
-      "summary": "来源：深圳阳光采购平台 ｜ 关键词：会议 ｜ 发布日期：2026-12-15",
-      "detail": "由每日自动同步生成。原始标题：2026年深圳地区市场客服业务暨经营分析系列会议活动项目候选人公示。请点击来源链接核实详情、预算与截止日期。",
-      "source": "深圳阳光采购平台",
-      "sourceUrl": "https://ygcg.szexgrp.com/jyxxDetails.htm?bidSectionNumber=YG26ZX0061842-01&contentId=20818194&code=hxrgs",
       "follow": false
     },
     {
