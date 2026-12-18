@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18 04:53 (北京时间)",
-  "source_generated_at": "2026-12-17 01:27",
-  "source_total": 19767,
-  "matched_count": 250,
-  "total": 342,
+  "generated_at": "2026-12-19 04:54 (北京时间)",
+  "source_generated_at": "2026-12-18 08:46",
+  "source_total": 20193,
+  "matched_count": 253,
+  "total": 345,
   "open_count": 127,
   "projects": [
     {
@@ -2638,6 +2638,99 @@
       "detail": "依据 A-25 条。该案特点是将单价异常也纳入警戒线核查，防止通过不平衡报价规避总价审查。",
       "source": "重庆市公共资源交易监督管理局",
       "sourceUrl": "https://ggzyjyjgj.cq.gov.cn/xmxx/002008/20261118/448a9708-140a-4ff9-8e8b-cafe298f9918.html"
+    },
+    {
+      "id": "D8a29c9f1",
+      "category": "yale",
+      "name": "深圳市宝安区人民医院整体改造工程（二期）配套医疗设备购置、信息化建设及首次开办配置项目--机器人和第二批办公会议设备采购项目中标（成交）结果公告",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-17",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "会议系统"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "中标",
+        "信息化建设",
+        "机器人",
+        "会议"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：信息化建设、机器人、会议 ｜ 发布日期：2026-12-17",
+      "detail": "由每日自动同步生成。原始标题：深圳市宝安区人民医院整体改造工程（二期）配套医疗设备购置、信息化建设及首次开办配置项目--机器人和第二批办公会议设备采购项目中标（成交）结果公告。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20824614",
+      "follow": false
+    },
+    {
+      "id": "D77e8fe68",
+      "category": "yale",
+      "name": "【初始合同】深圳职业技术大学深汕校区（开办）家具项目（会议室、多功能厅、休息室及教师公寓补配）合同公示",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-17",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "会议系统"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "其他",
+        "会议",
+        "多功能厅"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：会议、多功能厅 ｜ 发布日期：2026-12-17",
+      "detail": "由每日自动同步生成。原始标题：【初始合同】深圳职业技术大学深汕校区（开办）家具项目（会议室、多功能厅、休息室及教师公寓补配）合同公示。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20823194",
+      "follow": false
+    },
+    {
+      "id": "D78038547",
+      "category": "yale",
+      "name": "中共深圳市委党校LED显示屏项目中标（成交）结果公告",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-17",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "LED显示"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "中标",
+        "LED"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：LED ｜ 发布日期：2026-12-17",
+      "detail": "由每日自动同步生成。原始标题：中共深圳市委党校LED显示屏项目中标（成交）结果公告。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20824924",
+      "follow": false
     },
     {
       "id": "D32335d7c",
