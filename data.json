@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-19 04:54 (北京时间)",
-  "source_generated_at": "2026-12-18 08:46",
-  "source_total": 20193,
-  "matched_count": 253,
-  "total": 345,
-  "open_count": 127,
+  "generated_at": "2026-12-20 03:59 (北京时间)",
+  "source_generated_at": "2026-12-19 08:37",
+  "source_total": 20804,
+  "matched_count": 261,
+  "total": 353,
+  "open_count": 129,
   "projects": [
     {
       "id": "O01",
@@ -2638,6 +2638,248 @@
       "detail": "依据 A-25 条。该案特点是将单价异常也纳入警戒线核查，防止通过不平衡报价规避总价审查。",
       "source": "重庆市公共资源交易监督管理局",
       "sourceUrl": "https://ggzyjyjgj.cq.gov.cn/xmxx/002008/20261118/448a9708-140a-4ff9-8e8b-cafe298f9918.html"
+    },
+    {
+      "id": "Dfb76e6fc",
+      "category": "yale",
+      "name": "2026年深圳地区市场客服业务暨经营分析系列会议活动项目结果公示",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-18",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "会议系统"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "其他",
+        "会议"
+      ],
+      "summary": "来源：深圳阳光采购平台 ｜ 关键词：会议 ｜ 发布日期：2026-12-18",
+      "detail": "由每日自动同步生成。原始标题：2026年深圳地区市场客服业务暨经营分析系列会议活动项目结果公示。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳阳光采购平台",
+      "sourceUrl": "https://ygcg.szexgrp.com/jyxxDetails.htm?bidSectionNumber=YG26ZX0061842-01&contentId=20828276&code=jggs",
+      "follow": false
+    },
+    {
+      "id": "D5c6e6190",
+      "category": "yale",
+      "name": "深圳国际交流中心会议中心AV辅材采购项目（二次）候选人公示",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-18",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "会议系统"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "中标",
+        "会议"
+      ],
+      "summary": "来源：深圳阳光采购平台 ｜ 关键词：会议 ｜ 发布日期：2026-12-18",
+      "detail": "由每日自动同步生成。原始标题：深圳国际交流中心会议中心AV辅材采购项目（二次）候选人公示。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳阳光采购平台",
+      "sourceUrl": "https://ygcg.szexgrp.com/jyxxDetails.htm?bidSectionNumber=YG26QG0056459-01-C1&contentId=20826920&code=hxrgs",
+      "follow": false
+    },
+    {
+      "id": "D78dacb10",
+      "category": "open",
+      "name": "深圳市第二高级中学中心校区智慧校园管理—信息化运维服务的采购公告",
+      "type": "在招项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-18",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "其他"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "在招",
+        "智慧校园",
+        "运维"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：智慧校园、运维 ｜ 发布日期：2026-12-18",
+      "detail": "由每日自动同步生成。原始标题：深圳市第二高级中学中心校区智慧校园管理—信息化运维服务的采购公告。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20827489",
+      "follow": false
+    },
+    {
+      "id": "D63d2ad7d",
+      "category": "yale",
+      "name": "深圳职业技术大学深汕校区（开办）D01公共机房多媒体设备中标（成交）结果公告",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-18",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "多媒体系统"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "中标",
+        "多媒体"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：多媒体 ｜ 发布日期：2026-12-18",
+      "detail": "由每日自动同步生成。原始标题：深圳职业技术大学深汕校区（开办）D01公共机房多媒体设备中标（成交）结果公告。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20828889",
+      "follow": false
+    },
+    {
+      "id": "D8adc1ed9",
+      "category": "yale",
+      "name": "2026-2027年度党政机关会议定点场所框架协议采购项目（第二批）入围结果公告--深圳大中华喜来登酒店有限公司",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-18",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "会议系统"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "中标",
+        "会议",
+        "酒店"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：会议、酒店 ｜ 发布日期：2026-12-18",
+      "detail": "由每日自动同步生成。原始标题：2026-2027年度党政机关会议定点场所框架协议采购项目（第二批）入围结果公告--深圳大中华喜来登酒店有限公司。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20827635",
+      "follow": false
+    },
+    {
+      "id": "Dab8e5966",
+      "category": "yale",
+      "name": "深圳市博伦职业技术学校学校广场LED大屏更换意向公开",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-18",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "LED显示"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "规划",
+        "LED"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：LED ｜ 发布日期：2026-12-18",
+      "detail": "由每日自动同步生成。原始标题：深圳市博伦职业技术学校学校广场LED大屏更换意向公开。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20829092",
+      "follow": false
+    },
+    {
+      "id": "D0194577c",
+      "category": "open",
+      "name": "海港人寿广东分公司广州越秀金融大厦灯光秀采购项目",
+      "type": "在招项目",
+      "region": "广东",
+      "city": "广州",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-17",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "舞台灯光"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "在招",
+        "灯光"
+      ],
+      "summary": "来源：深圳阳光采购平台 ｜ 关键词：灯光 ｜ 发布日期：2026-12-17",
+      "detail": "由每日自动同步生成。原始标题：海港人寿广东分公司广州越秀金融大厦灯光秀采购项目。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳阳光采购平台",
+      "sourceUrl": "https://ygcg.szexgrp.com/jyxxDetails.htm?bidSectionNumber=YG26ZD0063256-01&contentId=20823920&code=yqh",
+      "follow": false
+    },
+    {
+      "id": "D701db934",
+      "category": "yale",
+      "name": "深圳湾科技生态园三四区LED导示牌模组维修工程结果公示",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-17",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "LED显示"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "其他",
+        "LED"
+      ],
+      "summary": "来源：深圳阳光采购平台 ｜ 关键词：LED ｜ 发布日期：2026-12-17",
+      "detail": "由每日自动同步生成。原始标题：深圳湾科技生态园三四区LED导示牌模组维修工程结果公示。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳阳光采购平台",
+      "sourceUrl": "https://ygcg.szexgrp.com/jyxxDetails.htm?bidSectionNumber=YG26ZX0061556-01&contentId=20822953&code=jggs",
+      "follow": false
     },
     {
       "id": "D8a29c9f1",
