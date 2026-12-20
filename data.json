@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20 03:59 (北京时间)",
-  "source_generated_at": "2026-12-19 08:37",
-  "source_total": 20804,
-  "matched_count": 261,
-  "total": 353,
+  "generated_at": "2026-12-21 04:23 (北京时间)",
+  "source_generated_at": "2026-12-20 08:42",
+  "source_total": 20900,
+  "matched_count": 262,
+  "total": 354,
   "open_count": 129,
   "projects": [
     {
@@ -2697,6 +2697,36 @@
       "detail": "由每日自动同步生成。原始标题：深圳国际交流中心会议中心AV辅材采购项目（二次）候选人公示。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳阳光采购平台",
       "sourceUrl": "https://ygcg.szexgrp.com/jyxxDetails.htm?bidSectionNumber=YG26QG0056459-01-C1&contentId=20826920&code=hxrgs",
+      "follow": false
+    },
+    {
+      "id": "D46e0172c",
+      "category": "yale",
+      "name": "深业家之福罗湖口岸LED屏广告投放服务",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "罗湖",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-18",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "LED显示"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "其他",
+        "LED"
+      ],
+      "summary": "来源：深圳阳光采购平台 ｜ 关键词：LED ｜ 发布日期：2026-12-18",
+      "detail": "由每日自动同步生成。原始标题：深业家之福罗湖口岸LED屏广告投放服务。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳阳光采购平台",
+      "sourceUrl": "https://ygcg.szexgrp.com/jyxxDetails.htm?bidSectionNumber=&contentId=20826394&code=xjgg",
       "follow": false
     },
     {
