@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22 07:23 (北京时间)",
-  "source_generated_at": "2026-12-21 19:07",
-  "source_total": 21827,
-  "matched_count": 262,
-  "total": 354,
-  "open_count": 129,
+  "generated_at": "2026-12-23 05:47 (北京时间)",
+  "source_generated_at": "2026-12-22 08:41",
+  "source_total": 22486,
+  "matched_count": 264,
+  "total": 356,
+  "open_count": 130,
   "projects": [
     {
       "id": "O01",
@@ -2638,6 +2638,68 @@
       "detail": "依据 A-25 条。该案特点是将单价异常也纳入警戒线核查，防止通过不平衡报价规避总价审查。",
       "source": "重庆市公共资源交易监督管理局",
       "sourceUrl": "https://ggzyjyjgj.cq.gov.cn/xmxx/002008/20261118/448a9708-140a-4ff9-8e8b-cafe298f9918.html"
+    },
+    {
+      "id": "Df20fa395",
+      "category": "open",
+      "name": "【初始合同】深圳市宝安区人民医院整体改造工程（二期）配套医疗设备购置、信息化建设及首次开办配置项目--机器人和第二批办公会议设备采购项目合同公示",
+      "type": "在招项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-21",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "会议系统"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "在招",
+        "信息化建设",
+        "机器人",
+        "会议"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：信息化建设、机器人、会议 ｜ 发布日期：2026-12-21",
+      "detail": "由每日自动同步生成。原始标题：【初始合同】深圳市宝安区人民医院整体改造工程（二期）配套医疗设备购置、信息化建设及首次开办配置项目--机器人和第二批办公会议设备采购项目合同公示。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20833803",
+      "follow": false
+    },
+    {
+      "id": "Da1c2a956",
+      "category": "yale",
+      "name": "【初始合同】深圳创新高级中学智慧校园建设项目合同公示",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-21",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "其他"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "其他",
+        "智慧校园"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：智慧校园 ｜ 发布日期：2026-12-21",
+      "detail": "由每日自动同步生成。原始标题：【初始合同】深圳创新高级中学智慧校园建设项目合同公示。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20834107",
+      "follow": false
     },
     {
       "id": "Dfb76e6fc",
