@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23 05:47 (北京时间)",
-  "source_generated_at": "2026-12-22 08:41",
-  "source_total": 22486,
-  "matched_count": 264,
-  "total": 356,
-  "open_count": 130,
+  "generated_at": "2026-12-24 05:45 (北京时间)",
+  "source_generated_at": "2026-12-23 08:43",
+  "source_total": 23879,
+  "matched_count": 273,
+  "total": 365,
+  "open_count": 133,
   "projects": [
     {
       "id": "O01",
@@ -2638,6 +2638,278 @@
       "detail": "依据 A-25 条。该案特点是将单价异常也纳入警戒线核查，防止通过不平衡报价规避总价审查。",
       "source": "重庆市公共资源交易监督管理局",
       "sourceUrl": "https://ggzyjyjgj.cq.gov.cn/xmxx/002008/20261118/448a9708-140a-4ff9-8e8b-cafe298f9918.html"
+    },
+    {
+      "id": "Da412e6b0",
+      "category": "open",
+      "name": "深圳市宝安区深能环保有限公司一期26年12月电气专业LED照明灯等备件采购WN-XJ-26-120-1",
+      "type": "在招项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-22",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "LED显示"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "在招",
+        "LED"
+      ],
+      "summary": "来源：深圳阳光采购平台 ｜ 关键词：LED ｜ 发布日期：2026-12-22",
+      "detail": "由每日自动同步生成。原始标题：深圳市宝安区深能环保有限公司一期26年12月电气专业LED照明灯等备件采购WN-XJ-26-120-1。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳阳光采购平台",
+      "sourceUrl": "https://ygcg.szexgrp.com/jyxxDetails.htm?bidSectionNumber=PUR261201642&contentId=20836643&code=cggg",
+      "follow": false
+    },
+    {
+      "id": "D25dea5a4",
+      "category": "open",
+      "name": "深圳巴士集团工会专项会议保障人员纪念品采购项目",
+      "type": "在招项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-22",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "会议系统"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "在招",
+        "会议"
+      ],
+      "summary": "来源：深圳阳光采购平台 ｜ 关键词：会议 ｜ 发布日期：2026-12-22",
+      "detail": "由每日自动同步生成。原始标题：深圳巴士集团工会专项会议保障人员纪念品采购项目。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳阳光采购平台",
+      "sourceUrl": "https://ygcg.szexgrp.com/jyxxDetails.htm?bidSectionNumber=YG26ZX0063445-01&contentId=20834882&code=cggg",
+      "follow": false
+    },
+    {
+      "id": "Dba680841",
+      "category": "yale",
+      "name": "【初始合同】深圳职业技术大学深汕校区（开办）D01公共机房多媒体设备合同公示",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-22",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "多媒体系统"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "其他",
+        "多媒体"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：多媒体 ｜ 发布日期：2026-12-22",
+      "detail": "由每日自动同步生成。原始标题：【初始合同】深圳职业技术大学深汕校区（开办）D01公共机房多媒体设备合同公示。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20836214",
+      "follow": false
+    },
+    {
+      "id": "Ddd399b94",
+      "category": "open",
+      "name": "【初始合同】香港中文大学（深圳）医院8号楼会议室设备采购项目合同公示",
+      "type": "在招项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-22",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "会议系统"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "在招",
+        "会议",
+        "会议室"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：会议、会议室 ｜ 发布日期：2026-12-22",
+      "detail": "由每日自动同步生成。原始标题：【初始合同】香港中文大学（深圳）医院8号楼会议室设备采购项目合同公示。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20837051",
+      "follow": false
+    },
+    {
+      "id": "D039d5fe2",
+      "category": "yale",
+      "name": "龙岗区委党校迁址重建工程学校交流中心室固定座椅、LED屏和教室电教设备采购项目招标文件附件变更",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "龙岗",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-22",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "LED显示"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "更正",
+        "LED"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：LED ｜ 发布日期：2026-12-22",
+      "detail": "由每日自动同步生成。原始标题：龙岗区委党校迁址重建工程学校交流中心室固定座椅、LED屏和教室电教设备采购项目招标文件附件变更。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20836535",
+      "follow": false
+    },
+    {
+      "id": "Df260a275",
+      "category": "yale",
+      "name": "龙岗区委党校迁址重建工程学校交流中心室固定座椅、LED屏和教室电教设备采购项目截标时间变更",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "龙岗",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-22",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "LED显示"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "更正",
+        "LED"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：LED ｜ 发布日期：2026-12-22",
+      "detail": "由每日自动同步生成。原始标题：龙岗区委党校迁址重建工程学校交流中心室固定座椅、LED屏和教室电教设备采购项目截标时间变更。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20836536",
+      "follow": false
+    },
+    {
+      "id": "Df46299d9",
+      "category": "yale",
+      "name": "龙岗区委党校迁址重建工程学校交流中心室固定座椅、LED屏和教室电教设备采购项目招标文件技术标部分变更",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "龙岗",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-22",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "LED显示"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "更正",
+        "LED"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：LED ｜ 发布日期：2026-12-22",
+      "detail": "由每日自动同步生成。原始标题：龙岗区委党校迁址重建工程学校交流中心室固定座椅、LED屏和教室电教设备采购项目招标文件技术标部分变更。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20836534",
+      "follow": false
+    },
+    {
+      "id": "D8ddf744a",
+      "category": "yale",
+      "name": "深圳机场信息大楼会议室更新改造项目公告",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-21",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "会议系统"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "其他",
+        "会议",
+        "会议室"
+      ],
+      "summary": "来源：深圳阳光采购平台 ｜ 关键词：会议、会议室 ｜ 发布日期：2026-12-21",
+      "detail": "由每日自动同步生成。原始标题：深圳机场信息大楼会议室更新改造项目公告。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳阳光采购平台",
+      "sourceUrl": "https://ygcg.szexgrp.com/jyxxDetails.htm?bidSectionNumber=SZJC-JZ-JT-2026-04040-001&contentId=20833114&code=cggg",
+      "follow": false
+    },
+    {
+      "id": "D66d480d5",
+      "category": "yale",
+      "name": "深圳国际交流中心会议中心AV辅材采购项目（二次）中标结果公示",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-21",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "会议系统"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "中标",
+        "会议"
+      ],
+      "summary": "来源：深圳阳光采购平台 ｜ 关键词：会议 ｜ 发布日期：2026-12-21",
+      "detail": "由每日自动同步生成。原始标题：深圳国际交流中心会议中心AV辅材采购项目（二次）中标结果公示。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳阳光采购平台",
+      "sourceUrl": "https://ygcg.szexgrp.com/jyxxDetails.htm?bidSectionNumber=YG26QG0056459-01-C1&contentId=20833013&code=jggs",
+      "follow": false
     },
     {
       "id": "Df20fa395",
