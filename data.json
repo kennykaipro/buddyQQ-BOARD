@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-24 05:45 (北京时间)",
-  "source_generated_at": "2026-12-23 08:43",
-  "source_total": 23879,
-  "matched_count": 273,
-  "total": 365,
-  "open_count": 133,
+  "generated_at": "2026-12-25 05:46 (北京时间)",
+  "source_generated_at": "2026-12-24 08:42",
+  "source_total": 25096,
+  "matched_count": 277,
+  "total": 369,
+  "open_count": 134,
   "projects": [
     {
       "id": "O01",
@@ -2638,6 +2638,128 @@
       "detail": "依据 A-25 条。该案特点是将单价异常也纳入警戒线核查，防止通过不平衡报价规避总价审查。",
       "source": "重庆市公共资源交易监督管理局",
       "sourceUrl": "https://ggzyjyjgj.cq.gov.cn/xmxx/002008/20261118/448a9708-140a-4ff9-8e8b-cafe298f9918.html"
+    },
+    {
+      "id": "Dc6f4c5b7",
+      "category": "yale",
+      "name": "深圳医学科学院永久场地地块二会议设备采购项目中标（成交）结果公告",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-23",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "会议系统"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "中标",
+        "会议"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：会议 ｜ 发布日期：2026-12-23",
+      "detail": "由每日自动同步生成。原始标题：深圳医学科学院永久场地地块二会议设备采购项目中标（成交）结果公告。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20840025",
+      "follow": false
+    },
+    {
+      "id": "D83967e8c",
+      "category": "yale",
+      "name": "2026-2027年度党政机关会议定点场所框架协议采购项目（第二批）入围结果公告--深圳深铁酒店管理有限公司北站分公司",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-23",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "会议系统"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "中标",
+        "会议",
+        "酒店"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：会议、酒店 ｜ 发布日期：2026-12-23",
+      "detail": "由每日自动同步生成。原始标题：2026-2027年度党政机关会议定点场所框架协议采购项目（第二批）入围结果公告--深圳深铁酒店管理有限公司北站分公司。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20838588",
+      "follow": false
+    },
+    {
+      "id": "D044e2b2c",
+      "category": "open",
+      "name": "香港中文大学（深圳）音乐学院图书馆多功能影音厅高清投影仪采购项目竞价采购招标失败公告",
+      "type": "在招项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-23",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "多媒体系统"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "在招",
+        "投影",
+        "图书馆"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：投影、图书馆 ｜ 发布日期：2026-12-23",
+      "detail": "由每日自动同步生成。原始标题：香港中文大学（深圳）音乐学院图书馆多功能影音厅高清投影仪采购项目竞价采购招标失败公告。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20839333",
+      "follow": false
+    },
+    {
+      "id": "D9d1f065e",
+      "category": "yale",
+      "name": "【初始合同】中共深圳市委党校LED显示屏项目合同公示",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-23",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "LED显示"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "其他",
+        "LED"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：LED ｜ 发布日期：2026-12-23",
+      "detail": "由每日自动同步生成。原始标题：【初始合同】中共深圳市委党校LED显示屏项目合同公示。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20839866",
+      "follow": false
     },
     {
       "id": "Da412e6b0",
