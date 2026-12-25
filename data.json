@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-25 05:46 (北京时间)",
-  "source_generated_at": "2026-12-24 08:42",
-  "source_total": 25096,
-  "matched_count": 277,
-  "total": 369,
-  "open_count": 134,
+  "generated_at": "2026-12-26 05:47 (北京时间)",
+  "source_generated_at": "2026-12-25 02:11",
+  "source_total": 25431,
+  "matched_count": 281,
+  "total": 373,
+  "open_count": 135,
   "projects": [
     {
       "id": "O01",
@@ -2638,6 +2638,126 @@
       "detail": "依据 A-25 条。该案特点是将单价异常也纳入警戒线核查，防止通过不平衡报价规避总价审查。",
       "source": "重庆市公共资源交易监督管理局",
       "sourceUrl": "https://ggzyjyjgj.cq.gov.cn/xmxx/002008/20261118/448a9708-140a-4ff9-8e8b-cafe298f9918.html"
+    },
+    {
+      "id": "D5cd4f991",
+      "category": "yale",
+      "name": "深圳星光园区-202611-星光立索-小改-D3-4-25R&26R隔墙拆除、灯光改造采购项目候选人公示",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-24",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "舞台灯光"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "中标",
+        "灯光"
+      ],
+      "summary": "来源：深圳阳光采购平台 ｜ 关键词：灯光 ｜ 发布日期：2026-12-24",
+      "detail": "由每日自动同步生成。原始标题：深圳星光园区-202611-星光立索-小改-D3-4-25R&26R隔墙拆除、灯光改造采购项目候选人公示。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳阳光采购平台",
+      "sourceUrl": "https://ygcg.szexgrp.com/jyxxDetails.htm?bidSectionNumber=YG26ZX0062621-01&contentId=20843001&code=hxrgs",
+      "follow": false
+    },
+    {
+      "id": "D3c9bf187",
+      "category": "open",
+      "name": "南山能源生态园二期LED灯具采购NT-XJ-26-142-1",
+      "type": "在招项目",
+      "region": "广东",
+      "city": "南山",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-24",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "LED显示"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "在招",
+        "LED"
+      ],
+      "summary": "来源：深圳阳光采购平台 ｜ 关键词：LED ｜ 发布日期：2026-12-24",
+      "detail": "由每日自动同步生成。原始标题：南山能源生态园二期LED灯具采购NT-XJ-26-142-1。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳阳光采购平台",
+      "sourceUrl": "https://ygcg.szexgrp.com/jyxxDetails.htm?bidSectionNumber=PUR261202002&contentId=20841442&code=cggg",
+      "follow": false
+    },
+    {
+      "id": "D3464543b",
+      "category": "yale",
+      "name": "深圳市国际贸易展览有限公司2027-2029年度舞台设备及会议物料租赁服务项目候选人公示",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-24",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "会议系统"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "中标",
+        "会议"
+      ],
+      "summary": "来源：深圳阳光采购平台 ｜ 关键词：会议 ｜ 发布日期：2026-12-24",
+      "detail": "由每日自动同步生成。原始标题：深圳市国际贸易展览有限公司2027-2029年度舞台设备及会议物料租赁服务项目候选人公示。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳阳光采购平台",
+      "sourceUrl": "https://ygcg.szexgrp.com/jyxxDetails.htm?bidSectionNumber=YG26QG0061993-01&contentId=20841098&code=hxrgs",
+      "follow": false
+    },
+    {
+      "id": "D5460ed82",
+      "category": "yale",
+      "name": "2027年深圳国际会展中心会议服务劳务谈判采购成交候选人公示",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-24",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "会议系统"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "中标",
+        "会议"
+      ],
+      "summary": "来源：招商局集团电子招标采购交易平台 ｜ 关键词：会议 ｜ 发布日期：2026-12-24",
+      "detail": "由每日自动同步生成。原始标题：2027年深圳国际会展中心会议服务劳务谈判采购成交候选人公示。请点击来源链接核实详情、预算与截止日期。",
+      "source": "招商局集团电子招标采购交易平台",
+      "sourceUrl": "https://dzzb.ciesco.com.cn/zsj-portal/trade-infomation/detail/purchase-notice?zbFangShi=6&xinXiLaiYuan=6&banBenHao=3&guid=7a959b16-d570-4099-8843-65fd189dfaeb&dataLeiXing=4&xmBH=&bdBH=G1100000175301097001001&noticeType=2",
+      "follow": false
     },
     {
       "id": "Dc6f4c5b7",
