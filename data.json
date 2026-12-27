@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27 04:36 (北京时间)",
-  "source_generated_at": "2026-12-26 02:02",
-  "source_total": 25775,
-  "matched_count": 289,
-  "total": 381,
+  "generated_at": "2026-12-28 05:13 (北京时间)",
+  "source_generated_at": "2026-12-27 01:12",
+  "source_total": 25843,
+  "matched_count": 291,
+  "total": 383,
   "open_count": 138,
   "projects": [
     {
@@ -2638,6 +2638,68 @@
       "detail": "依据 A-25 条。该案特点是将单价异常也纳入警戒线核查，防止通过不平衡报价规避总价审查。",
       "source": "重庆市公共资源交易监督管理局",
       "sourceUrl": "https://ggzyjyjgj.cq.gov.cn/xmxx/002008/20261118/448a9708-140a-4ff9-8e8b-cafe298f9918.html"
+    },
+    {
+      "id": "D2f95e003",
+      "category": "yale",
+      "name": "深圳市第二高级中学宝安校区智慧校园综合运维管理—信息化运维的采购结果公告",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-26",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "其他"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "中标",
+        "智慧校园",
+        "运维"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：智慧校园、运维 ｜ 发布日期：2026-12-26",
+      "detail": "由每日自动同步生成。原始标题：深圳市第二高级中学宝安校区智慧校园综合运维管理—信息化运维的采购结果公告。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20846747",
+      "follow": false
+    },
+    {
+      "id": "Dcd65ed22",
+      "category": "yale",
+      "name": "深圳市第二高级中学宝安校区智慧校园综合运维管理—空调运维服务的采购结果公告",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-26",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "其他"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "中标",
+        "智慧校园",
+        "运维"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：智慧校园、运维 ｜ 发布日期：2026-12-26",
+      "detail": "由每日自动同步生成。原始标题：深圳市第二高级中学宝安校区智慧校园综合运维管理—空调运维服务的采购结果公告。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20846746",
+      "follow": false
     },
     {
       "id": "Db50ec487",
