@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-29 08:50 (北京时间)",
-  "source_generated_at": "2026-12-28 01:56",
-  "source_total": 25900,
-  "matched_count": 293,
-  "total": 385,
-  "open_count": 138,
+  "generated_at": "2026-12-30 06:33 (北京时间)",
+  "source_generated_at": "2026-12-29 09:17",
+  "source_total": 26374,
+  "matched_count": 302,
+  "total": 392,
+  "open_count": 137,
   "projects": [
     {
       "id": "O01",
@@ -2640,6 +2640,36 @@
       "sourceUrl": "https://ggzyjyjgj.cq.gov.cn/xmxx/002008/20261118/448a9708-140a-4ff9-8e8b-cafe298f9918.html"
     },
     {
+      "id": "D6fb2908f",
+      "category": "yale",
+      "name": "深圳湾科技生态园三四区2026-2028年度LED大屏和信息发布系统维保服务项目(二次)候选人公示",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-28",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "LED显示"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "中标",
+        "LED"
+      ],
+      "summary": "来源：深圳阳光采购平台 ｜ 关键词：LED ｜ 发布日期：2026-12-28",
+      "detail": "由每日自动同步生成。原始标题：深圳湾科技生态园三四区2026-2028年度LED大屏和信息发布系统维保服务项目(二次)候选人公示。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳阳光采购平台",
+      "sourceUrl": "https://ygcg.szexgrp.com/jyxxDetails.htm?bidSectionNumber=YG26ZG0060202-01-C1&contentId=20849977&code=hxrgs",
+      "follow": false
+    },
+    {
       "id": "D40c67e63",
       "category": "yale",
       "name": "大鹏环水2026年机房会议系统维护升级采购项目(二次采购)结果公告",
@@ -2666,6 +2696,245 @@
       "detail": "由每日自动同步生成。原始标题：大鹏环水2026年机房会议系统维护升级采购项目(二次采购)结果公告。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳环水集团·招标采购",
       "sourceUrl": "https://cg.sz-water.com.cn:443/hfcgjggg/97539.jhtml",
+      "follow": false
+    },
+    {
+      "id": "Df2c69fb1",
+      "category": "yale",
+      "name": "红岭二楼会议设备及监控设备升级流标公告",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-28",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "其他"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "更正"
+      ],
+      "summary": "来源：深圳环水集团·招标采购 ｜ 关键词：未标注 ｜ 发布日期：2026-12-28",
+      "detail": "由每日自动同步生成。原始标题：红岭二楼会议设备及监控设备升级流标公告。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳环水集团·招标采购",
+      "sourceUrl": "https://cg.sz-water.com.cn:443/hfzzgg/97633.jhtml",
+      "follow": false
+    },
+    {
+      "id": "D936dd6c8",
+      "category": "open",
+      "name": "龙岗区委党校迁址重建工程学校交流中心室固定座椅、LED屏和教室电教设备采购项目最高投标限价",
+      "type": "在招项目",
+      "region": "广东",
+      "city": "龙岗",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-28",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "LED显示"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "在招",
+        "LED"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：LED ｜ 发布日期：2026-12-28",
+      "detail": "由每日自动同步生成。原始标题：龙岗区委党校迁址重建工程学校交流中心室固定座椅、LED屏和教室电教设备采购项目最高投标限价。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20798348",
+      "follow": false
+    },
+    {
+      "id": "D264c7aae",
+      "category": "yale",
+      "name": "龙岗区委党校迁址重建工程学校交流中心室固定座椅、LED屏和教室电教设备采购项目【已变更】",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "龙岗",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-28",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "LED显示"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "更正",
+        "LED"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：LED ｜ 发布日期：2026-12-28",
+      "detail": "由每日自动同步生成。原始标题：龙岗区委党校迁址重建工程学校交流中心室固定座椅、LED屏和教室电教设备采购项目【已变更】。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20798419",
+      "follow": false
+    },
+    {
+      "id": "Dc9a8969b",
+      "category": "yale",
+      "name": "龙岗区委党校迁址重建工程学校交流中心室固定座椅、LED屏和教室电教设备采购项目公告变更",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "龙岗",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-28",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "LED显示"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "更正",
+        "LED"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：LED ｜ 发布日期：2026-12-28",
+      "detail": "由每日自动同步生成。原始标题：龙岗区委党校迁址重建工程学校交流中心室固定座椅、LED屏和教室电教设备采购项目公告变更。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20850461",
+      "follow": false
+    },
+    {
+      "id": "De070e753",
+      "category": "yale",
+      "name": "龙岗区委党校迁址重建工程学校交流中心室固定座椅、LED屏和教室电教设备采购项目招标文件附件变更",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "龙岗",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-28",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "LED显示"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "更正",
+        "LED"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：LED ｜ 发布日期：2026-12-28",
+      "detail": "由每日自动同步生成。原始标题：龙岗区委党校迁址重建工程学校交流中心室固定座椅、LED屏和教室电教设备采购项目招标文件附件变更。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20850459",
+      "follow": false
+    },
+    {
+      "id": "D7e328ee4",
+      "category": "yale",
+      "name": "龙岗区委党校迁址重建工程学校交流中心室固定座椅、LED屏和教室电教设备采购项目截标时间变更",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "龙岗",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-28",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "LED显示"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "更正",
+        "LED"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：LED ｜ 发布日期：2026-12-28",
+      "detail": "由每日自动同步生成。原始标题：龙岗区委党校迁址重建工程学校交流中心室固定座椅、LED屏和教室电教设备采购项目截标时间变更。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20850460",
+      "follow": false
+    },
+    {
+      "id": "Db0f42d85",
+      "category": "yale",
+      "name": "龙岗区委党校迁址重建工程学校交流中心室固定座椅、LED屏和教室电教设备采购项目招标文件清单变更",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "龙岗",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-28",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "LED显示"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "更正",
+        "LED"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：LED ｜ 发布日期：2026-12-28",
+      "detail": "由每日自动同步生成。原始标题：龙岗区委党校迁址重建工程学校交流中心室固定座椅、LED屏和教室电教设备采购项目招标文件清单变更。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20850458",
+      "follow": false
+    },
+    {
+      "id": "De297ac33",
+      "category": "yale",
+      "name": "龙岗区委党校迁址重建工程学校交流中心室固定座椅、LED屏和教室电教设备采购项目招标控制价变更",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "龙岗",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-28",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "LED显示"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "更正",
+        "LED"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：LED ｜ 发布日期：2026-12-28",
+      "detail": "由每日自动同步生成。原始标题：龙岗区委党校迁址重建工程学校交流中心室固定座椅、LED屏和教室电教设备采购项目招标控制价变更。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20850457",
       "follow": false
     },
     {
@@ -4988,66 +5257,6 @@
       "detail": "由每日自动同步生成。原始标题：【初始合同】深圳市第一职业技术学校职教园校区（一期）办公会议图书馆家具采购项目合同公示。请点击来源链接核实详情、预算与截止日期。",
       "source": "深圳公共资源交易中心",
       "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20799954",
-      "follow": false
-    },
-    {
-      "id": "D264c7aae",
-      "category": "open",
-      "name": "龙岗区委党校迁址重建工程学校交流中心室固定座椅、LED屏和教室电教设备采购项目",
-      "type": "在招项目",
-      "region": "广东",
-      "city": "龙岗",
-      "amount": 0,
-      "budget": 0,
-      "winner": "",
-      "date": "2026-12-08",
-      "due": "",
-      "deadline": "",
-      "bidMethod": "",
-      "biz": [
-        "LED显示"
-      ],
-      "fit": "track",
-      "local": true,
-      "tags": [
-        "每日抓取",
-        "在招",
-        "LED"
-      ],
-      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：LED ｜ 发布日期：2026-12-08",
-      "detail": "由每日自动同步生成。原始标题：龙岗区委党校迁址重建工程学校交流中心室固定座椅、LED屏和教室电教设备采购项目。请点击来源链接核实详情、预算与截止日期。",
-      "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20798419",
-      "follow": false
-    },
-    {
-      "id": "D936dd6c8",
-      "category": "open",
-      "name": "龙岗区委党校迁址重建工程学校交流中心室固定座椅、LED屏和教室电教设备采购项目最高投标限价",
-      "type": "在招项目",
-      "region": "广东",
-      "city": "龙岗",
-      "amount": 0,
-      "budget": 0,
-      "winner": "",
-      "date": "2026-12-08",
-      "due": "",
-      "deadline": "",
-      "bidMethod": "",
-      "biz": [
-        "LED显示"
-      ],
-      "fit": "track",
-      "local": true,
-      "tags": [
-        "每日抓取",
-        "在招",
-        "LED"
-      ],
-      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：LED ｜ 发布日期：2026-12-08",
-      "detail": "由每日自动同步生成。原始标题：龙岗区委党校迁址重建工程学校交流中心室固定座椅、LED屏和教室电教设备采购项目最高投标限价。请点击来源链接核实详情、预算与截止日期。",
-      "source": "深圳公共资源交易中心",
-      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20798348",
       "follow": false
     },
     {
