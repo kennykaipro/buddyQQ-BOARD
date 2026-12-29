@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28 05:13 (北京时间)",
-  "source_generated_at": "2026-12-27 01:12",
-  "source_total": 25843,
-  "matched_count": 291,
-  "total": 383,
+  "generated_at": "2026-12-29 08:50 (北京时间)",
+  "source_generated_at": "2026-12-28 01:56",
+  "source_total": 25900,
+  "matched_count": 293,
+  "total": 385,
   "open_count": 138,
   "projects": [
     {
@@ -2638,6 +2638,65 @@
       "detail": "依据 A-25 条。该案特点是将单价异常也纳入警戒线核查，防止通过不平衡报价规避总价审查。",
       "source": "重庆市公共资源交易监督管理局",
       "sourceUrl": "https://ggzyjyjgj.cq.gov.cn/xmxx/002008/20261118/448a9708-140a-4ff9-8e8b-cafe298f9918.html"
+    },
+    {
+      "id": "D40c67e63",
+      "category": "yale",
+      "name": "大鹏环水2026年机房会议系统维护升级采购项目(二次采购)结果公告",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-28",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "其他"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "中标"
+      ],
+      "summary": "来源：深圳环水集团·招标采购 ｜ 关键词：未标注 ｜ 发布日期：2026-12-28",
+      "detail": "由每日自动同步生成。原始标题：大鹏环水2026年机房会议系统维护升级采购项目(二次采购)结果公告。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳环水集团·招标采购",
+      "sourceUrl": "https://cg.sz-water.com.cn:443/hfcgjggg/97539.jhtml",
+      "follow": false
+    },
+    {
+      "id": "Dfbaf3987",
+      "category": "yale",
+      "name": "2026-2027年深圳交易集团华为视频云会议SaaS版授权服务项目候选人公示",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-27",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "会议系统"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "中标",
+        "会议"
+      ],
+      "summary": "来源：深圳阳光采购平台 ｜ 关键词：会议 ｜ 发布日期：2026-12-27",
+      "detail": "由每日自动同步生成。原始标题：2026-2027年深圳交易集团华为视频云会议SaaS版授权服务项目候选人公示。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳阳光采购平台",
+      "sourceUrl": "https://ygcg.szexgrp.com/jyxxDetails.htm?bidSectionNumber=YG26ZQ0064327-01&contentId=20847711&code=hxrgs",
+      "follow": false
     },
     {
       "id": "D2f95e003",
