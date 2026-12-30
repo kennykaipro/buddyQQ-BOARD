@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30 06:33 (北京时间)",
-  "source_generated_at": "2026-12-29 09:17",
-  "source_total": 26374,
-  "matched_count": 302,
-  "total": 392,
-  "open_count": 137,
+  "generated_at": "2026-12-31 06:36 (北京时间)",
+  "source_generated_at": "2026-12-30 02:27",
+  "source_total": 26601,
+  "matched_count": 306,
+  "total": 396,
+  "open_count": 139,
   "projects": [
     {
       "id": "O01",
@@ -2638,6 +2638,127 @@
       "detail": "依据 A-25 条。该案特点是将单价异常也纳入警戒线核查，防止通过不平衡报价规避总价审查。",
       "source": "重庆市公共资源交易监督管理局",
       "sourceUrl": "https://ggzyjyjgj.cq.gov.cn/xmxx/002008/20261118/448a9708-140a-4ff9-8e8b-cafe298f9918.html"
+    },
+    {
+      "id": "D0144ce86",
+      "category": "open",
+      "name": "深圳国际交流中心会议中心皮质会议用品采购项目",
+      "type": "在招项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-29",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "会议系统"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "在招",
+        "会议"
+      ],
+      "summary": "来源：深圳阳光采购平台 ｜ 关键词：会议 ｜ 发布日期：2026-12-29",
+      "detail": "由每日自动同步生成。原始标题：深圳国际交流中心会议中心皮质会议用品采购项目。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳阳光采购平台",
+      "sourceUrl": "https://ygcg.szexgrp.com/jyxxDetails.htm?bidSectionNumber=YG26ZG0064496-01&contentId=20853375&code=cggg",
+      "follow": false
+    },
+    {
+      "id": "D8ec49b26",
+      "category": "yale",
+      "name": "深圳国际交流中心会议中心生活垃圾清运服务合同续签",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-29",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "会议系统"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "其他",
+        "会议"
+      ],
+      "summary": "来源：深圳阳光采购平台 ｜ 关键词：会议 ｜ 发布日期：2026-12-29",
+      "detail": "由每日自动同步生成。原始标题：深圳国际交流中心会议中心生活垃圾清运服务合同续签。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳阳光采购平台",
+      "sourceUrl": "https://ygcg.szexgrp.com/jyxxDetails.htm?bidSectionNumber=&contentId=20852064&code=htxqgs",
+      "follow": false
+    },
+    {
+      "id": "D2a1a74ed",
+      "category": "yale",
+      "name": "深圳市第二高级中学中心校区智慧校园管理—信息化运维服务的采购结果公告",
+      "type": "历史项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-29",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "其他"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "中标",
+        "智慧校园",
+        "运维"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：智慧校园、运维 ｜ 发布日期：2026-12-29",
+      "detail": "由每日自动同步生成。原始标题：深圳市第二高级中学中心校区智慧校园管理—信息化运维服务的采购结果公告。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20853682",
+      "follow": false
+    },
+    {
+      "id": "D35adea86",
+      "category": "open",
+      "name": "深圳莲花山学校LED屏采购项目（A）招标公告(重新采购第1次)",
+      "type": "在招项目",
+      "region": "广东",
+      "city": "深圳",
+      "amount": 0,
+      "budget": 0,
+      "winner": "",
+      "date": "2026-12-29",
+      "due": "",
+      "deadline": "",
+      "bidMethod": "",
+      "biz": [
+        "LED显示"
+      ],
+      "fit": "track",
+      "local": true,
+      "tags": [
+        "每日抓取",
+        "在招",
+        "LED"
+      ],
+      "summary": "来源：深圳公共资源交易中心 ｜ 关键词：LED ｜ 发布日期：2026-12-29",
+      "detail": "由每日自动同步生成。原始标题：深圳莲花山学校LED屏采购项目（A）招标公告(重新采购第1次)。请点击来源链接核实详情、预算与截止日期。",
+      "source": "深圳公共资源交易中心",
+      "sourceUrl": "https://www.szggzy.com/jygg/details.html?contentId=20854001",
+      "follow": false
     },
     {
       "id": "D6fb2908f",
